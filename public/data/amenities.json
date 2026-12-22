@@ -1,0 +1,1022 @@
+{
+  "source": {
+    "id": "dosm-hh-access",
+    "name": "DOSM • Household access to basic amenities",
+    "source_url": "https://storage.dosm.gov.my/hies/hh_access_amenities.csv",
+    "catalogue_url": "https://data.gov.my/data-catalogue/hh_access_amenities",
+    "publication_date": "2026-09-30",
+    "retrieved_at": "2026-12-14T15:28:25.813Z",
+    "license": "CC BY 4.0",
+    "resolution": "district",
+    "quality": "Official survey estimates; not village observations",
+    "is_demo": false,
+    "sha256": "0735ab580e056cf317e756d2ff4d013f6342e2ab849613b678855d3037992a70",
+    "schema": [
+      "date",
+      "state",
+      "district",
+      "piped_water",
+      "sanitation",
+      "electricity"
+    ]
+  },
+  "data": [
+    {
+      "state": "Johor",
+      "district": "Batu Pahat",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Johor Bahru",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Kluang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Kota Tinggi",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Kulai",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Mersing",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Muar",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Pontian",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Segamat",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Johor",
+      "district": "Tangkak",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Baling",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Bandar Baharu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Kota Setar",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Kuala Muda",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Kubang Pasu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Kulim",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Langkawi",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Padang Terap",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Pendang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Pokok Sena",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Sik",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kedah",
+      "district": "Yan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Bachok",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Gua Musang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Jeli",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Kecil Lojing",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Kota Bharu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Kuala Krai",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Machang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Pasir Mas",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Pasir Puteh",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Tanah Merah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Kelantan",
+      "district": "Tumpat",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Melaka",
+      "district": "Alor Gajah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Melaka",
+      "district": "Jasin",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Melaka",
+      "district": "Melaka Tengah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Jelebu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Jempol",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Kuala Pilah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Port Dickson",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Rembau",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Seremban",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Negeri Sembilan",
+      "district": "Tampin",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Bentong",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Bera",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Cameron Highlands",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Jerantut",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Kuantan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Lipis",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Maran",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Pekan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Raub",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Rompin",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pahang",
+      "district": "Temerloh",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Bagan Datuk",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Batang Padang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Hilir Perak",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Hulu Perak",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Kampar",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Kerian",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Kinta",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Kuala Kangsar",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Larut dan Matang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Manjung",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Muallim",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Perak Tengah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perak",
+      "district": "Selama",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Perlis",
+      "district": "Perlis",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pulau Pinang",
+      "district": "Barat Daya",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pulau Pinang",
+      "district": "Seberang Perai Selatan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pulau Pinang",
+      "district": "Seberang Perai Tengah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pulau Pinang",
+      "district": "Seberang Perai Utara",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Pulau Pinang",
+      "district": "Timur Laut",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Beaufort",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Beluran",
+      "date": "2024-01-01",
+      "electricity": 82.95
+    },
+    {
+      "state": "Sabah",
+      "district": "Kalabakan",
+      "date": "2024-01-01",
+      "electricity": 96.43
+    },
+    {
+      "state": "Sabah",
+      "district": "Keningau",
+      "date": "2024-01-01",
+      "electricity": 99.32
+    },
+    {
+      "state": "Sabah",
+      "district": "Kinabatangan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Kota Belud",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Kota Kinabalu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Kota Marudu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Kuala Penyu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Kudat",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Kunak",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Lahad Datu",
+      "date": "2024-01-01",
+      "electricity": 99.75
+    },
+    {
+      "state": "Sabah",
+      "district": "Membakut",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Nabawan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Papar",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Penampang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Pitas",
+      "date": "2024-01-01",
+      "electricity": 86.96
+    },
+    {
+      "state": "Sabah",
+      "district": "Putatan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Ranau",
+      "date": "2024-01-01",
+      "electricity": 95.86
+    },
+    {
+      "state": "Sabah",
+      "district": "Sandakan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Semporna",
+      "date": "2024-01-01",
+      "electricity": 98.91
+    },
+    {
+      "state": "Sabah",
+      "district": "Sipitang",
+      "date": "2024-01-01",
+      "electricity": 95.63
+    },
+    {
+      "state": "Sabah",
+      "district": "Tambunan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Tawau",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Telupid",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Tenom",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Tongod",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sabah",
+      "district": "Tuaran",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Asajaya",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Bau",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Belaga",
+      "date": "2024-01-01",
+      "electricity": 90.91
+    },
+    {
+      "state": "Sarawak",
+      "district": "Beluru",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Betong",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Bintulu",
+      "date": "2024-01-01",
+      "electricity": 99.47
+    },
+    {
+      "state": "Sarawak",
+      "district": "Bukit Mabong",
+      "date": "2024-01-01",
+      "electricity": 54.17
+    },
+    {
+      "state": "Sarawak",
+      "district": "Dalat",
+      "date": "2024-01-01",
+      "electricity": 98.55
+    },
+    {
+      "state": "Sarawak",
+      "district": "Daro",
+      "date": "2024-01-01",
+      "electricity": 96.43
+    },
+    {
+      "state": "Sarawak",
+      "district": "Gedong",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Julau",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Kabong",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Kanowit",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Kapit",
+      "date": "2024-01-01",
+      "electricity": 86.64
+    },
+    {
+      "state": "Sarawak",
+      "district": "Kuching",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Lawas",
+      "date": "2024-01-01",
+      "electricity": 96.63
+    },
+    {
+      "state": "Sarawak",
+      "district": "Limbang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Lingga",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Lubok Antu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Lundu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Maradong",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Marudi",
+      "date": "2024-01-01",
+      "electricity": 94.94
+    },
+    {
+      "state": "Sarawak",
+      "district": "Matu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Miri",
+      "date": "2024-01-01",
+      "electricity": 99.91
+    },
+    {
+      "state": "Sarawak",
+      "district": "Mukah",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Pakan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Pantu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Pusa",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Samarahan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Saratok",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Sarikei",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Sebauh",
+      "date": "2024-01-01",
+      "electricity": 98.55
+    },
+    {
+      "state": "Sarawak",
+      "district": "Sebuyau",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Selangau",
+      "date": "2024-01-01",
+      "electricity": 95.96
+    },
+    {
+      "state": "Sarawak",
+      "district": "Serian",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Sibu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Siburan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Simunjan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Song",
+      "date": "2024-01-01",
+      "electricity": 81.69
+    },
+    {
+      "state": "Sarawak",
+      "district": "Sri Aman",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Subis",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Tanjung Manis",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Tatau",
+      "date": "2024-01-01",
+      "electricity": 87.01
+    },
+    {
+      "state": "Sarawak",
+      "district": "Tebedu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Sarawak",
+      "district": "Telang Usan",
+      "date": "2024-01-01",
+      "electricity": 93.75
+    },
+    {
+      "state": "Selangor",
+      "district": "Gombak",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Hulu Langat",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Hulu Selangor",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Klang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Kuala Langat",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Kuala Selangor",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Petaling",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Sabak Bernam",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Selangor",
+      "district": "Sepang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Besut",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Dungun",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Hulu Terengganu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Kemaman",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Kuala Nerus",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Kuala Terengganu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Marang",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "Terengganu",
+      "district": "Setiu",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "W.P. Kuala Lumpur",
+      "district": "W.P. Kuala Lumpur",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "W.P. Labuan",
+      "district": "W.P. Labuan",
+      "date": "2024-01-01",
+      "electricity": 100
+    },
+    {
+      "state": "W.P. Putrajaya",
+      "district": "W.P. Putrajaya",
+      "date": "2024-01-01",
+      "electricity": 100
+    }
+  ],
+  "latestDate": "2024-01-01"
+}
